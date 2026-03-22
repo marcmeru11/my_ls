@@ -1,0 +1,7 @@
+[package]
+name = "my_ls"
+version = "0.1.0"
+edition = "2021"
+
+# No external dependencies required for this simple example.
+# Removed `colored` and `chrono` so the project can build/run offline.
